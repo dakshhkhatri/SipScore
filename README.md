@@ -62,7 +62,7 @@ The dataset had imbalance in wine quality classes.
 pip install -r requirements.txt
 streamlit run app.py
 
-🔥 Short Summary (for viva / quick explain)
+🔥 Short Summary 
 
 - Built a wine quality prediction model using Random Forest  
 - Performed feature engineering to improve relationships between variables  
